@@ -1,6 +1,7 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><title>PC Cleaner / Miner Hunter</title>
-<style>body{font-family:system-ui;background:#111;color:#eee;max-width:800px;margin:40px auto;padding:20px}a.btn{background:#e11;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;display:inline-block}code{background:#222;padding:2px 6px}</style>
-<h1>PC Cleaner / Miner Hunter</h1><p>Busca procesos sospechosos y mineros en Windows y Linux.</p>
-<p><a class="btn" href="https://raw.githubusercontent.com/VictoriaPashkouskaya/pc-cleaner-miner-hunter/main/pc_cleaner.py">Descargar pc_cleaner.py</a></p>
-<h2>Cómo probar</h2><pre>python3 pc_cleaner.py
-py pc_cleaner.py</pre>
+<!doctype html><html><head><meta charset="utf-8"><title>PC Cleaner</title><script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script><script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script></head>
+<body style="background:#111;color:#eee;font-family:system-ui"><div id="root"></div>
+<script>
+const {useState}=React;
+function App(){const [out,setOut]=useState('');const run=()=>setOut('Descarga pc_cleaner.py y ejecuta: py pc_cleaner.py');return React.createElement('div',{style:{maxWidth:800,margin:'40px auto'}},React.createElement('h1',null,'PC Cleaner / Miner Hunter'),React.createElement('p',null,'React front, Python busca mineros Windows/Linux.'),React.createElement('button',{onClick:run},'Probar'),React.createElement('pre',null,out),React.createElement('p',null,React.createElement('a',{href:'https://raw.githubusercontent.com/VictoriaPashkouskaya/pc-cleaner-miner-hunter/main/pc_cleaner.py',style:{color:'#f66'}},'Descargar pc_cleaner.py')))}
+ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(App));
+</script></body></html>
